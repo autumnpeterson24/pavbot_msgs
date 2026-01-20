@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pavbot_msgs</name>
+  <version>0.0.1</version>
+  <description>Message definitions shared across PAVbot packages.</description>
+
+  <maintainer email="petersonautumn24@gmail.com">PAVbot Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Message generation -->
+  <build_depend>rosidl_default_generators</build_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <!-- Types used in WheelCmd -->
+  <depend>builtin_interfaces</depend>
+
+  <!-- Required for interface-only pkgs -->
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
